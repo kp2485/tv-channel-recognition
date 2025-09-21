@@ -1,0 +1,47 @@
+{
+  "annotations": [
+    {
+      "image": "CNN/cnn1.jpeg",
+      "annotations": [
+        {
+          "label": "CNN",
+          "coordinates": {
+            "x": 50,
+            "y": 50,
+            "width": 200,
+            "height": 100
+          }
+        }
+      ]
+    },
+    {
+      "image": "CNN/cnn2.jpeg",
+      "annotations": [
+        {
+          "label": "CNN",
+          "coordinates": {
+            "x": 50,
+            "y": 50,
+            "width": 200,
+            "height": 100
+          }
+        }
+      ]
+    },
+    {
+      "image": "Fox/fox1.jpeg",
+      "annotations": [
+        {
+          "label": "Fox",
+          "coordinates": {
+            "x": 50,
+            "y": 50,
+            "width": 200,
+            "height": 100
+          }
+        }
+      ]
+    }
+  ]
+}
+

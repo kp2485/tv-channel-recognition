@@ -1,14 +1,32 @@
-# Recognizing Objects in Live Capture
+# TV Channel Recognition in Live Capture
 
-Apply Vision algorithms to identify objects in real-time video.
+Apply Vision algorithms to identify TV channels in real-time video with haptic feedback.
 
 ## Overview
 
-With the [Vision](https://developer.apple.com/documentation/vision) framework, you can recognize objects in live capture.  Starting in iOS 12, macOS 10.14, and tvOS 12, Vision requests made with a Core ML model return results as  [`VNRecognizedObjectObservation`](https://developer.apple.com/documentation/vision/vnrecognizedobjectobservation) objects, which identify objects found in the captured scene.
+With the [Vision](https://developer.apple.com/documentation/vision) framework, you can recognize TV screens and identify specific TV channels in live capture. Starting in iOS 12, macOS 10.14, and tvOS 12, Vision requests made with a Core ML model return results as [`VNRecognizedObjectObservation`](https://developer.apple.com/documentation/vision/vnrecognizedobjectobservation) objects, which identify TV screens and channels found in the captured scene.
 
-This sample app shows you how to set up your camera for live capture, incorporate a Core ML model into Vision, and parse results as classified objects.
+This app shows you how to:
+- Set up camera capture for TV channel recognition
+- Incorporate a Core ML model into Vision for channel detection
+- Display green borders around detected TV screens
+- Show channel information in the format "CHANNEL: [NAME] ([CONFIDENCE%])"
+- Provide different haptic feedback for screen detection vs. channel identification
 
-![Example screenshots of app identifying a croissant and bananas in live capture.](Documentation/BananaCroissant.png)
+## Features
+
+- **Real-time TV Screen Detection**: Identifies TV screens with green borders
+- **Channel Recognition**: Recognizes 10 major US TV channels (CNN, Fox, MSNBC, ABC, NBC, CBS, ESPN, Discovery, History, National Geographic)
+- **Haptic Feedback**: 
+  - Single pulse for TV screen detection
+  - Double pulse for successful channel identification
+- **Confidence Display**: Shows detection confidence as percentage
+
+## Model Requirements
+
+⚠️ **Important**: This app requires a custom Core ML model trained for TV channel recognition. See `TV_CHANNEL_MODEL_README.md` for detailed model training requirements.
+
+The current `ObjectDetector.mlmodel` is a placeholder from the original food recognition sample and must be replaced with a TV channel detection model.
 
 ## Set Up Live Capture
 

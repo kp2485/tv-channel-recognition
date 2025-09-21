@@ -1,8 +1,8 @@
 /*
-See the LICENSE.txt file for this sample’s licensing information.
+See the LICENSE.txt file for this sample's licensing information.
 
 Abstract:
-Contains the view controller for the Breakfast Finder.
+Contains the base view controller for TV channel recognition with camera capture setup.
 */
 
 import UIKit
